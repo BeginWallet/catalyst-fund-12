@@ -4,7 +4,8 @@ Voting (M1), Biometric Seedphrase (M2) and Bitcoin (M4) are live in production (
 
 * Final close-out report (PDF): [m6/Begin Wallet - Catalyst Fund 12 Milestone 6 Final Close-out Report.pdf](m6/Begin%20Wallet%20-%20Catalyst%20Fund%2012%20Milestone%206%20Final%20Close-out%20Report.pdf)
 * Final close-out report (HTML): [m6/report.html](m6/report.html)
-* Final close-out video: https://www.youtube.com/watch?v=tbz0UIBLAoc
+* Final close-out video (narrated): https://www.youtube.com/watch?v=spF7qOs7Wo8
+* Product demo video: https://www.youtube.com/watch?v=tbz0UIBLAoc
 * Integrated walkthrough (all modules): https://www.youtube.com/shorts/rZRVoh-R6IY
 * Begin Wallet (Chrome), v2.6.4: https://chrome.google.com/webstore/detail/begin-wallet/nhbicdelgedinnbcidconlnfeionhbml
 
